@@ -34,7 +34,7 @@ X_train,X_test,y_train,y_test=train_test_split(
   stratify=y
 )
 print("\nTraining samples:",X_train.shape[0])
-print("Testing samples:"X-test.shape[0])
+print("Testing samples:",X-test.shape[0])
 models={
   "Logistics Regression":LogisticRegression(
     max_iter=5000

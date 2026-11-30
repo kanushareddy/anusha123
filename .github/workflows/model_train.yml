@@ -16,7 +16,7 @@ jobs:
          pwd
          echo "Files in repository root:"
          ls -la
-         echo"Searching for test_model.py:"
+         echo "Searching for test_model.py:"
          find . -name"test-model.py"
      - name: Checkout Repository Code
        uses: actions/checkout@v4
